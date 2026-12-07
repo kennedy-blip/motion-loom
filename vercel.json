@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/api/(.*)","destination":"/api/loom_export.go"},{"source":"/(.*)","destination":"/index.html"}]}
