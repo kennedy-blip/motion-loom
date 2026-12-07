@@ -1,0 +1,1 @@
+<script setup>defineProps({modules:Array});const emit=defineEmits(['open']);</script><template><nav class="module-dock"><button v-for="m in modules" :key="m.id" @click="emit('open',m.id)"><span>{{m.icon}}</span><small>{{m.name}}</small></button><div class="dock-core">M</div></nav></template>
